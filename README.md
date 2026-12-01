@@ -4,6 +4,8 @@ Screenshots, an animated preview and a demo video for **Glassmorph**, a VS Code 
 
 These files are hosted here so the extension's Marketplace page can show them. The extension's source code is not in this repository.
 
+**Found a bug or have an idea?** [Open an issue](https://github.com/ShanmukhaSrinivasa/glassmorph-media/issues) here. Include your VS Code version, your OS and what you see.
+
 | File | What it shows |
 |---|---|
 | `glassmorph-demo.mp4` | 60-second demo, 1920×1080 |
